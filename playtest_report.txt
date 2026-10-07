@@ -1,0 +1,29 @@
+========================================================
+试玩报告
+========================================================
+
+崩溃次数: 0
+死胡同次数: 0
+
+分支覆盖:
+  beijing_mao: 4 次
+  beijing_rebel: 3 次
+  harbin_stay: 6 次
+  japan_usa: 3 次
+  pyongyang: 4 次
+  sakhalin: 4 次
+  vladivostok: 4 次
+
+结局达成:
+  beijing_mao: 4 次
+  beijing_rebel: 3 次
+  harbin_stay: 6 次
+  japan_usa: 3 次
+  pyongyang: 4 次
+  sakhalin: 4 次
+  vladivostok: 4 次
+
+发现的问题:
+  无问题
+
+========================================================
